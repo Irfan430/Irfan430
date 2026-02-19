@@ -8,13 +8,13 @@
 
 ### 🚀 About Me
 
-I am a passionate **AI Architect** and **Full Stack Developer** dedicated to building autonomous systems and intelligent automation tools. My most recent major project is **LUNA-ULTRA**, a next-generation AI Control Center designed for full OS control and system automation.
+I am a dedicated **AI Architect** and **Full Stack Developer** with a strong passion for building autonomous systems and intelligent automation tools. My expertise lies in designing and implementing robust solutions for operating system control and advanced agent-based AI. My flagship project, **LUNA-ULTRA**, exemplifies my commitment to creating next-generation AI control centers.
 
-- 🔭 I’m currently working on **LUNA-ULTRA v3.0** with advanced Agent Mode.
-- 🌱 I’m currently learning **Advanced Machine Learning** and **Cloud Security**.
-- 👯 I’m looking to collaborate on **Open Source AI Projects**.
-- 💬 Ask me about **Python, AI Agents, or System Automation**.
-- 📫 How to reach me: [Telegram](https://t.me/Irfan430)
+- 🔭 I am currently advancing **LUNA-ULTRA v3.0**, focusing on its sophisticated Agent Mode capabilities.
+- 🌱 I am continuously expanding my knowledge in **Advanced Machine Learning** and **Cloud Security** to build more resilient and intelligent systems.
+- 👯 I am actively seeking collaborations on impactful **Open Source AI Projects** that push the boundaries of autonomous technology.
+- 💬 Feel free to ask me about **Python, AI Agents, System Automation, or Full Stack Development**.
+- 📫 Connect with me: [Telegram](https://t.me/Irfan430) | [LinkedIn](https://www.linkedin.com/in/your-linkedin-profile) (Replace with your actual LinkedIn profile URL)
 
 ---
 
@@ -59,8 +59,8 @@ I am a passionate **AI Architect** and **Full Stack Developer** dedicated to bui
 
 ### 🌟 Featured Projects
 
-- **[DDOS-XO (LUNA-ULTRA)](https://github.com/Irfan430/DDOS-XO)**: The ultimate autonomous AI Architect & OS Control Center with advanced Agent Mode.
-- **[Autonomous-Agent-Framework]**: A modular framework for building self-evolving AI agents.
+- **[DDOS-XO (LUNA-ULTRA)](https://github.com/Irfan430/DDOS-XO)**: The ultimate autonomous AI Architect & OS Control Center with advanced Agent Mode, featuring self-healing code, state persistence, and multi-agent collaboration.
+- **[Autonomous-Agent-Framework]**: A robust and modular framework designed for building, deploying, and managing self-evolving AI agents capable of complex task execution and continuous learning.
 
 ---
 
@@ -69,5 +69,5 @@ I am a passionate **AI Architect** and **Full Stack Developer** dedicated to bui
 </p>
 
 <p align="center">
-  <i>"Code is like humor. When you have to explain it, it’s bad."</i>
+  <i>"The only way to do great work is to love what you do."</i>
 </p>
